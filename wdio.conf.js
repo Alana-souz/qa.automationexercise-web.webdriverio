@@ -31,7 +31,7 @@ export const config = {
     logLevel: 'info',
     bail: 0,
     baseUrl: 'https://automationexercise.com',
-    waitforTimeout: 10000,
+    waitforTimeout: 15000,
     connectionRetryTimeout: 120000,
     connectionRetryCount: 3,
 

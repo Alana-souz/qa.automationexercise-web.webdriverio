@@ -25,63 +25,34 @@ export default class RegisterPage extends Page {
     get createAccountButton() { return $('button[data-qa="create-account"]'); }
 
     async formAccountInformation(userData) {
-        await this.passwordInput.waitForDisplayed();
         await this.passwordInput.setValue(userData.password);
-        
-        await this.daysSelect.waitForDisplayed();
         await this.daysSelect.selectByVisibleText(userData.day);
-        
-        await this.monthsSelect.waitForDisplayed();
         await this.monthsSelect.selectByVisibleText(userData.month);
-        
-        await this.yearsSelect.waitForDisplayed();
         await this.yearsSelect.selectByVisibleText(userData.year);
     }
 
     async checkNewsletter() {
-        await this.newsletterCheckbox.waitForClickable();
         await this.newsletterCheckbox.click();
     }
 
     async checkOffers() {
-        await this.offersCheckbox.waitForClickable();
         await this.offersCheckbox.click();
     }
 
     async formAdressInformation(userData) {
-        await this.firstNameInput.waitForDisplayed();
         await this.firstNameInput.setValue(userData.firstName);
-        
-        await this.lastNameInput.waitForDisplayed();
         await this.lastNameInput.setValue(userData.lastName);
-        
-        await this.companyInput.waitForDisplayed();
         await this.companyInput.setValue(userData.company);
-        
-        await this.address1Input.waitForDisplayed();
         await this.address1Input.setValue(userData.address1);
-        
-        await this.address2Input.waitForDisplayed();
         await this.address2Input.setValue(userData.address2);
-        
-        await this.countrySelect.waitForDisplayed();
         await this.countrySelect.selectByVisibleText(userData.country);
-        
-        await this.stateInput.waitForDisplayed();
         await this.stateInput.setValue(userData.state);
-        
-        await this.cityInput.waitForDisplayed();
         await this.cityInput.setValue(userData.city || 'New York');
-        
-        await this.zipcodeInput.waitForDisplayed();
         await this.zipcodeInput.setValue(userData.zipcode || '10001');
-        
-        await this.mobileNumberInput.waitForDisplayed();
         await this.mobileNumberInput.setValue(userData.mobileNumber || '1234567890');
     }
 
     async createNewAccount() {
-        await this.createAccountButton.waitForClickable();
         await this.createAccountButton.click();
     }
 }

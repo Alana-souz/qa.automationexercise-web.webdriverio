@@ -7,7 +7,7 @@ import { generateNewFakeUser } from '../helpers/faker.js';
 
 let homePage, loginPage, registerPage, notificationPage, userData;
 
-describe('Register User Test', () => {
+describe('Registrar um usuário', () => {
     before(async () => {
         homePage = new HomePage();
         loginPage = new LoginPage();
@@ -18,33 +18,18 @@ describe('Register User Test', () => {
         await homePage.open();
     });
 
-    it('should register a new user successfully', async () => {
-        // Navigate to signup page
+    it('Deve registrar um novo usuário com sucesso', async () => {
         await homePage.goToSignUpLogin();
-        
-        // Fill signup form
         await loginPage.enterName(userData.name);
         await loginPage.enterEmail(userData.email);
         await loginPage.submitSignUp();
-        
-        // Verify account information page is displayed
         await expect(registerPage.titleAccountInformation).toBeDisplayed();
         await expect(registerPage.titleAccountInformation).toHaveText('ENTER ACCOUNT INFORMATION');
-        
-        // Fill account details
         await registerPage.formAccountInformation(userData);
-        
-        // Subscribe to newsletter and special offers
         await registerPage.checkNewsletter();
         await registerPage.checkOffers();
-        
-        // Fill address information
         await registerPage.formAdressInformation(userData);
-        
-        // Create account
         await registerPage.createNewAccount();
-        
-        // Verify success message
         await expect(notificationPage.successMessage).toBeDisplayed();
     });
 });
