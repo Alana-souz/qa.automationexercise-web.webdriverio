@@ -1,127 +1,129 @@
-# 🧪Automação Web –QA Automation Exercise
+# 🧪 QA Automation Exercise web.webdriverio – Automação Web End-to-End
 
-Automação de testes end-to-end desenvolvida com **WebdriverIO** para validar os principais fluxos da aplicação [Automation Exercise](https://automationexercise.com/test_cases).
+[![Node.js](https://img.shields.io/badge/Node.js-18+-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![WebdriverIO](https://img.shields.io/badge/WebdriverIO-v9-EA5906?logo=webdriverio&logoColor=white)](https://webdriver.io/)
+[![Allure Report](https://img.shields.io/badge/Allure-Report-FF4B2B?logo=allure&logoColor=white)](https://allurereport.org/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+---
+
+## 💡 **Visão Geral**
+
+Este projeto implementa **testes automatizados end-to-end** utilizando **WebdriverIO** para validar os principais fluxos do site [Automation Exercise](https://automationexercise.com/test_cases).  
+Os testes seguem boas práticas de QA, com **Padrão Page Object Model**, **Triple A Pattern (Arrange, Act, Assert)** e integração contínua via **GitHub Actions**.
 
 ---
 
 ## 📋 **Casos de Teste Automatizados**
 
 | ID | Nome do Caso de Teste | Descrição |
-|----|------------------------|------------|
-| TC-001 | Registrar um Usuário | Criação e exclusão de conta com verificação de sucesso. |
-| TC-009 | Search Product | Busca de produto e validação de resultados. |
-| TC-012 | Add Products in Cart | Adiciona produtos ao carrinho e valida preços e totais. |
-| TC-013 | Verify Product Quantity in Cart | Verifica a quantidade do produto adicionada no carrinho. |
-| TC-017 | Remove Products From Cart | Remove produto do carrinho e valida remoção. |
+|----|------------------------|-----------|
+| **TC-001** | Registrar um Usuário | Criação e exclusão de conta com verificação de sucesso. |
+| **TC-009** | Search Product | Busca de produto e validação de resultados. |
+| **TC-012** | Add Products in Cart | Adiciona produtos ao carrinho e valida preços e totais. |
+| **TC-013** | Verify Product Quantity in Cart | Verifica a quantidade do produto adicionada no carrinho. |
+| **TC-017** | Remove Products From Cart | Remove produto do carrinho e valida remoção. |
 
 ---
 
 ## 🧰 **Tecnologias Utilizadas**
 
-- [Node.js](https://nodejs.org/)
-- [WebdriverIO](https://webdriver.io/)
-- [npm]
-- [Allure Report](https://allurereport.org/)
-- [GitHub Actions](https://github.com/features/actions)
+- **[Node.js](https://nodejs.org/)**
+- **[WebdriverIO](https://webdriver.io/)**
+- **[npm](https://www.npmjs.com/)**
+- **[Allure Report](https://allurereport.org/)**
+- **[GitHub Actions](https://github.com/features/actions)**
 
 ---
 
 ## ⚙️ **Configuração do Ambiente**
 
-### 1️⃣ Pré-requisitos
-
-Certifique-se de ter instalado:
-
+### 🔹 Pré-requisitos
 - **Node.js** (versão 18 ou superior)  
-- **npm** (gerenciador de pacotes do Node)  
+- **npm** (gerenciador de pacotes do Node.js)
 
 ---
 
-### 2️⃣ Instalação do Projeto
-
-Clone este repositório:
+### 🔹 Instalação do Projeto ***
 
 ```bash
+# Clone o repositório
 git clone https://github.com/seu-usuario/qa.automationexercise-web.webdriverio.git
-Acesse o diretório do projeto:
 
+# Acesse o diretório
 cd qa.automationexercise-web.webdriverio
 
-
-Instale as dependências:
-
+# Instale as dependências
 npm install
 
-▶️ Execução dos Testes
-Executar todos os testes
-npx wdio run ./wdio.conf.js
+###▶️ Execução dos Testes 
+Comando	Descrição
+npx wdio run ./wdio.conf.js	Executa todos os testes
+npx wdio run ./wdio.conf.js --headless	Executa em modo headless
+npx wdio run ./wdio.conf.js --suite produtos	Executa uma suíte específica
 
-Executar em modo headless
-npx wdio run ./wdio.conf.js --headless
-
-Executar uma suíte específica
-npx wdio run ./wdio.conf.js --suite produtos
-
-
-(As suítes estão definidas no wdio.conf.js para organizar os testes por módulos.)
+⚙️ As suítes estão configuradas no arquivo wdio.conf.js para facilitar a organização dos testes por módulos.
 
 📊 Relatórios – Allure Report
-Gerar o relatório Allure
 
-Após a execução dos testes, gere o relatório com:
+Gerar e abrir relatórios interativos:
 
+# Gera o relatório Allure 
 npm run allure:generate
 
-Abrir o relatório Allure
+# Abre o relatório Allure no navegador
 npm run allure:open
 
+O Allure Report exibe métricas, capturas de tela e logs detalhados da execução.
 
-Isso abrirá o relatório interativo no navegador padrão, exibindo métricas de execução, capturas de tela e logs detalhados.
 🧱 Estrutura do Projeto
+
 📦 qa.automationexercise-web.webdriverio
 ├── 📁 test
 │   ├── 📁 pageobjects      # Mapeamento de elementos e ações das páginas
 │   ├── 📁 specs            # Casos de teste organizados por suítes
-│   └── 📁 helpers        # Dados e utilitários de apoio
+│   └── 📁 helpers          # Dados e utilitários de apoio
 ├── 📁 reports              # Relatórios Allure
 ├── wdio.conf.js            # Configurações principais do WebdriverIO
 ├── package.json            # Dependências e scripts do projeto
 └── README.md               # Documentação do projeto
-🧪 Padrões e Boas Práticas Adotadas
 
-✅ Padrão de Projeto Page Object Model (POM)
-✅ Estrutura de Teste Triple A (Arrange, Act, Assert)
-✅ Testes organizados em suítes funcionais
+###🧪 Padrões e Boas Práticas
+
+✅ Page Object Model (POM) – separação entre lógica e interface
+✅ Triple A Pattern – Arrange, Act, Assert
+✅ Suítes funcionais bem definidas
 ✅ Execução otimizada em modo headless
-✅ Integração contínua via GitHub Actions
-✅ Relatórios detalhados com Allure Reports
+✅ Integração contínua com GitHub Actions
+✅ Relatórios Allure com evidências e métricas
 
-⚡ Integração Contínua – GitHub Actions
-O projeto inclui um pipeline configurado para:
+###⚡ Integração Contínua – GitHub Actions
+
+Pipeline configurado em .github/workflows/ci.yml para:
+
 Instalar dependências
-Executar testes automatizados
-Gerar e publicar relatórios Allure como artefato
-Arquivo: .github/workflows/ci.yml
+Executar os testes automatizados
+Gerar e publicar relatórios Allure como artefatos
 
-🧩 Scripts Disponíveis
+###🧩 Scripts Disponíveis
 Comando	Descrição
-npm test	- Executa todos os testes
-npm run test:headless -	Executa testes em modo headless
-npm run allure:generate - Gera os relatórios do Allure 
-npx allure generate allure-results --clean -o allure-report -  Gerar o relatório atualizado
-npm run allure:open - Abre o relatório Allure localmente
+npm test	Executa todos os testes
+npm run test:headless	Executa testes em modo headless
+npm run allure:generate	Gera o relatório Allure
+npx allure generate allure-results --clean -o allure-report	Atualiza o relatório manualmente
+npm run allure:open	Abre o relatório localmente
 
-## Características Principais do Framework:
+🌟 Características Principais
 
-1. **Padrão Page Object**: Organização clara dos elementos e métodos
-2. **Triple A Pattern**: Todos os testes seguem Arrange-Act-Assert
-3. **Headless Execution**: Configuração para execução sem interface
-4. **Allure Reporting**: Relatórios detalhados e profissionais
-5. **CI/CD Integration**: Pipeline GitHub Actions configurada
+🧱 Padrão Page Object – estrutura modular e reutilizável
+🔄 Triple A Pattern – clareza na escrita dos testes
+🧭 Execução Headless – ideal para CI/CD
+📈 Relatórios Allure – visuais e detalhados
+⚙️ Pipeline GitHub Actions – automação completa de build e testes
 
+👩‍💻 Autora
 
-
-👩‍💻 Autor
-Alana Reis 
-Desenvolvido como parte do desafio técnico de QA
-
+Alana Reis
+💼 QA Engineer | Testes Automatizados Web
+📌 Desenvolvido como parte de um desafio técnico de QA
