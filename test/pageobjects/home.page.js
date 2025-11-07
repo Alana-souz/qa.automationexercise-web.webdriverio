@@ -14,4 +14,6 @@ export default class HomePage extends Page {
         await this.signUpLoginBtn.waitForClickable();
         await this.signUpLoginBtn.click();
     }
+
+    
 }
