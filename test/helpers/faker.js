@@ -1,7 +1,7 @@
 import { faker } from '@faker-js/faker';
 
 /**
- * Gerar novo usuario
+ * Gerar novo usuário
  */
 export function generateNewFakeUser() {
     return {
