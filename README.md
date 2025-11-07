@@ -1,4 +1,4 @@
-# 🧪 Projeto de Automação Web – Automation Exercise
+# 🧪Automação Web –QA Automation Exercise
 
 Automação de testes end-to-end desenvolvida com **WebdriverIO** para validar os principais fluxos da aplicação [Automation Exercise](https://automationexercise.com/test_cases).
 
@@ -20,8 +20,7 @@ Automação de testes end-to-end desenvolvida com **WebdriverIO** para validar o
 
 - [Node.js](https://nodejs.org/)
 - [WebdriverIO](https://webdriver.io/)
-- [Mocha](https://mochajs.org/)
-- [Chai](https://www.chaijs.com/)
+- [npm]
 - [Allure Report](https://allurereport.org/)
 - [GitHub Actions](https://github.com/features/actions)
 
@@ -124,3 +123,5 @@ npm run allure:open - Abre o relatório Allure localmente
 
 👩‍💻 Autor
 Alana Reis 
+Desenvolvido como parte do desafio técnico de QA
+
